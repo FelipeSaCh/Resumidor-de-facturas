@@ -1,0 +1,9 @@
+# Core dependencies
+python-dotenv>=1.0.1
+
+# PDF processing (commonly used for invoices)
+pypdf>=5.0.0
+
+# AI/LLM Summarization (optional, uncomment if needed)
+# google-genai
+# openai
